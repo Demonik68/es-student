@@ -71,3 +71,4 @@
 
 [![4.2.1 Драйвер BME280](https://github.com/Demonik68/es-student/actions/workflows/check-4-2-1.yml/badge.svg)](https://github.com/Demonik68/es-student/actions/workflows/check-4-2-1.yml)
 [![4.2.2 Однократное измерение BME280](https://github.com/Demonik68/es-student/actions/workflows/check-4-2-2.yml/badge.svg)](https://github.com/Demonik68/es-student/actions/workflows/check-4-2-2.yml)
+[![4.2.3 BME280](https://github.com/Demonik68/es-student/actions/workflows/check-4-2-3.yml/badge.svg)](https://github.com/Demonik68/es-student/actions/workflows/check-4-2-3.yml)
