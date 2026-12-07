@@ -3,50 +3,48 @@
 устройство: 2e8a:000a
 серийный номер: 07230C15195058CD
 порт: COM18
-начало: 2026-11-07T14:13:02
+начало: 2026-12-07T07:20:12
    0.000 --> 
-   0.558 --> help
-   0.559 <-- help
-   0.559 <-- help             list of commands
-   0.559 <-- timer_blink_start blink led by timer: timer_blink_start <period_ms>
-   0.559 <-- timer_blink_stop stop timer blink, number of toggles
-   0.559 <-- charge_on        charge RC circuit on GP22
-   0.559 <-- charge_off       discharge RC circuit
-   0.560 <-- tm_start         start telemetry: tm_start [<period_ms>]
-   0.560 <-- tm_stop          stop telemetry
-   0.560 <-- get_temp         chip temperature, degrees Celsius
-   0.560 <-- get_voltage      voltage on GP26, ADC input 0
-   0.560 <-- info             device passport
-   0.560 <-- uptime           time since reset
-   0.560 <-- pi_start         start pi calculation: pi_start [terms]
-   0.560 <-- pi               pi calculation state or result
-   0.560 <-- profiling        show stopwatches
-   0.560 <-- profiling_reset  reset stopwatches
-   0.560 <-- led_enable       turn LED on
-   0.560 <-- led_disable      turn LED off
-   0.620 <-- led_blink        blink LED
-   0.620 <-- led_period       set blink period: led_period <period_ms>
-   0.620 <-- button           button state and press count   
-   1.618 --> info
-   1.680 <-- info
-   1.680 <-- name: es-adc
-   1.680 <-- version: 1.0.0
-   1.680 <-- project: 311-adc
-   1.680 <-- repo: https://github.com/Demonik68/es-student
-   1.680 <-- board: pico
-   1.680 <-- serial: 07230C15195058CD
-   1.680 <-- chip: manufacturer 0x927, part 0x0002, revision 2
-   1.680 <-- pico-sdk: 2.3.0
-   2.678 --> get_temp
-   2.741 <-- get_temp
-   2.741 <-- temp: 32.3 C
-   3.740 --> get_temp
-   3.801 <-- get_temp
-   3.801 <-- temp: 31.8 C
-   4.799 --> get_temp
-   4.861 <-- get_temp
-   4.861 <-- temp: 32.3 C
-   5.856 --> get_voltage
-   5.918 <-- get_voltage
-   5.918 <-- voltage: 0.545 V
-итог: отправлено кадров 6, принято строк 17
+   0.501 --> help
+   0.503 <-- help
+   0.503 <-- help             list of commands
+   0.503 <-- info             device passport
+   0.503 <-- uptime           system uptime in ms
+   0.503 <-- led_enable       turn LED on
+   0.503 <-- led_disable      turn LED off
+   0.503 <-- led_blink        blink LED
+   0.503 <-- led_period       set LED blink period in ms
+   0.503 <-- button           button state and press count
+   0.503 <-- get_voltage      voltage on GP26, ADC input 0
+   0.503 <-- get_temp         chip temperature, degrees Celsius
+   0.503 <-- charge_on        set GP22 high; charge RC capacitor
+   0.504 <-- charge_off       set GP22 low; discharge RC capacitor
+   0.565 <-- tm_start         start telemetry stream [period_ms]
+   0.565 <-- tm_stop          stop telemetry stream
+   0.565 <-- pi_start         start Pi calculation
+   0.565 <-- pi               get Pi status or result
+   0.565 <-- profiling        print profiling statistics
+   0.565 <-- profiling_reset  reset profiling statistics
+   2.009 --> info
+   2.072 <-- info
+   2.072 <-- name: es-adc
+   2.072 <-- version: 1.0.0
+   2.072 <-- project: 311-adc
+   2.072 <-- repo: https://github.com/vladosikproger/es-student
+   2.072 <-- board: pico
+   2.073 <-- serial: 5303284730B4A41C
+   2.073 <-- chip: manufacturer 0x927, part 0x0002, revision 2
+   2.073 <-- pico-sdk: 2.3.0
+   3.012 --> get_temp
+   3.074 <-- get_temp
+   3.074 <-- temp: 27.1 C
+   4.016 --> get_temp
+   4.079 <-- get_temp
+   4.079 <-- temp: 28.1 C
+   5.023 --> get_temp
+   5.087 <-- get_temp
+   5.087 <-- temp: 28.1 C
+   6.029 --> get_voltage
+   6.091 <-- get_voltage
+   6.092 <-- voltage: 0.591 V
+итог: отправлено кадров 7, принято строк 36
